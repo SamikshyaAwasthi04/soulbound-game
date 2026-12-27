@@ -1,0 +1,6 @@
+{
+  "name": "SOULBOUND",
+  "description": "A dark atmospheric 2D side-scrolling platformer puzzle game where you separate your soul from your body to solve spirit puzzles and reach the exit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
